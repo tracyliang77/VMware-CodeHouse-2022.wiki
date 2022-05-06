@@ -8,6 +8,7 @@ To make sure you are comfortable with the framework we will be using, please rea
 
 ## What is Asynchronous Messaging 
 Asynchronous Messaging is a communication method where participants on both sides of the communication have the freedom to start, pause, and resume messaging on their own terms, eliminating the need to wait for a direct live connection (aka synchronous messages).
+
 Kafka is one of typical implementation as asynchronous messaging. Please refer to here to start https://kafka.apache.org/intro. 
 Activemq and RabbitMQ are similar implementation.  
 
